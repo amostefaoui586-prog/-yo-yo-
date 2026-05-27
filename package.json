@@ -1,0 +1,21 @@
+{
+  "name": "yo-yo-cli",
+  "version": "1.0.0",
+  "description": "Lightweight AI coding agent for your terminal",
+  "main": "src/index.js",
+  "bin": {
+    "yo-yo": "./src/index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "chalk": "^5.3.0",
+    "inquirer": "^10.1.0",
+    "ora": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["ai", "cli", "coding-agent", "llm"],
+  "license": "MIT"
+}
